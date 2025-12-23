@@ -1,0 +1,8 @@
+﻿
+<h3>Live Input Display</h3>
+<input class="form-control" @bind="inputText" @bind:event="oninput" placeholder="Type here..." />
+<p class="mt-2">You typed: <span style="color:blue; font-weight:bold;">@inputText</span></p>
+
+@code {
+    private string inputText = "";
+}

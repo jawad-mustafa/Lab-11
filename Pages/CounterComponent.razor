@@ -1,0 +1,12 @@
+﻿<h3>Counter Component</h3>
+<p>Current count: <strong>@currentCount</strong></p>
+<button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+
+@code {
+    private int currentCount = 0;
+
+    private void IncrementCount()
+    {
+        currentCount++;
+    }
+}

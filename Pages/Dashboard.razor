@@ -1,0 +1,42 @@
+﻿
+@page "/dashboard"
+
+<h1>University Dashboard</h1>
+<hr />
+<Component />
+<hr />
+
+<h3>Student Details:</h3>
+<div class="d-flex gap-2">
+    <StudentInfo Name="Ali Khan" RegNo="2022-IT-45" Program="BS IT" />
+    <StudentInfo Name="Ayesha Noor" RegNo="2021-CS-101" Program="MS CS" />
+</div>
+<hr />
+
+<CounterComponent />
+<hr />
+
+<h3>Enrolled Courses:</h3>
+<div class="d-flex gap-2">
+    <CourseCard CourseName="Web Engineering" CourseCode="CS-301" CreditHours="3" />
+    <CourseCard CourseName="Visual Programming" CourseCode="CS-202" CreditHours="4" />
+</div>
+<hr />
+
+
+<ProfileVisibility />
+
+<DepartmentInfo DeptName="Computer Science" FacultyName="Dr. Sarah Ahmed" />
+
+<div class="row">
+    <div class="col-md-6">
+        <AttendanceCounter />
+    </div>
+    <div class="col-md-6">
+        <UserInput />
+    </div>
+</div>
+
+@code {
+
+}

@@ -1,0 +1,23 @@
+﻿<h3>Profile Visibility Component</h3>
+
+<button class="btn btn-info mb-3" @onclick="ToggleProfile">
+    @(isVisible ? "Hide Profile Details" : "Show Profile Details")
+</button>
+
+@if (isVisible)
+{
+    <div class="card p-3 shadow-sm bg-light">
+        <h5 class="text-primary">Student Profile</h5>
+        <p><strong>Bio:</strong> Student at Air University.</p>
+        <p><strong>Status:</strong> Active & Enrolled</p>
+    </div>
+}
+
+@code {
+    private bool isVisible = false;
+
+    private void ToggleProfile()
+    {
+        isVisible = !isVisible; // True ko False aur False ko True karega
+    }
+}

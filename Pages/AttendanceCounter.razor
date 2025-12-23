@@ -1,0 +1,16 @@
+﻿<h3>Attendance Tracker</h3>
+<p>Attended Classes: <strong>@attendance</strong></p>
+
+<button class="btn btn-success" @onclick="MarkPresent">Present</button>
+<button class="btn btn-danger" @onclick="MarkAbsent">Absent</button>
+
+@code {
+    private int attendance = 0;
+
+    private void MarkPresent() => attendance++;
+
+    private void MarkAbsent()
+    {
+        if (attendance > 0) attendance--;
+    }
+}

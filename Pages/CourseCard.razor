@@ -1,0 +1,14 @@
+﻿<div class="card text-white bg-info mb-3" style="max-width: 18rem;">
+    <div class="card-header">Course Card</div>
+    <div class="card-body">
+        <h5 class="card-title">@CourseName</h5>
+        <p class="card-text">Code: @CourseCode</p>
+        <p class="card-text">Credit Hours: @CreditHours</p>
+    </div>
+</div>
+
+@code {
+    [Parameter] public string? CourseName { get; set; }
+    [Parameter] public string? CourseCode { get; set; }
+    [Parameter] public int CreditHours { get; set; }
+}

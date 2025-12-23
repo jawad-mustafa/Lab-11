@@ -1,0 +1,19 @@
+﻿<div class="card mt-2 p-3" style="width: 18rem;">
+    <div class="card-body">
+        <h5 class="card-title">Student Information</h5>
+        <p class="card-text"><b>Name:</b> @Name</p>
+        <p class="card-text"><b>Reg No:</b> @RegNo</p>
+        <p class="card-text"><b>Program:</b> @Program</p>
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public string? Name { get; set; }
+
+    [Parameter]
+    public string? RegNo { get; set; }
+
+    [Parameter]
+    public string? Program { get; set; }
+}
